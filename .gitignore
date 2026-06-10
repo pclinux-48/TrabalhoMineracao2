@@ -1,0 +1,37 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+outputs/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Arquivos temporarios e de sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Arquivos temporarios de editores/Office
+*~
+*.swp
+*.swo
+~$*
+
+# Logs e caches locais
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PDFs e exports gerados localmente
+outputs/pdf_exports/
+*.pdf
